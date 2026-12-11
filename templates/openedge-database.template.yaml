@@ -192,43 +192,43 @@ Mappings:
     AMI:
       OEDBAMZNLINUX2: Amazon Linux 2 AMI with OpenEdge Database
     af-south-1:
-      OEDBAMZNLINUX2: ami-0b2946e7542353956
+      OEDBAMZNLINUX2: ami-0245ffe2e1c1aa98b
     ap-east-1:
-      OEDBAMZNLINUX2: ami-036a38898522d40fd
+      OEDBAMZNLINUX2: ami-0e5889c91b65dc07e
     ap-northeast-1:
-      OEDBAMZNLINUX2: ami-0284c1929cb4cdcf7
+      OEDBAMZNLINUX2: ami-094c668eab6a8ce4c
     ap-northeast-2:
-      OEDBAMZNLINUX2: ami-0487d73a04e8549f2
+      OEDBAMZNLINUX2: ami-00d4347b9afac1a22
     ap-south-1:
-      OEDBAMZNLINUX2: ami-01d7d019925d5f767
+      OEDBAMZNLINUX2: ami-0d7c2be130aa388b2
     ap-southeast-1:
-      OEDBAMZNLINUX2: ami-01f8b4ac23e6231eb
+      OEDBAMZNLINUX2: ami-043156b2c875ce465
     ap-southeast-2:
-      OEDBAMZNLINUX2: ami-0e6d56db9411ffc17
+      OEDBAMZNLINUX2: ami-008257ab945fa75c7
     ca-central-1:
-      OEDBAMZNLINUX2: ami-025aa30bd3a56a6b4
+      OEDBAMZNLINUX2: ami-0d08852d5376201a7
     eu-central-1:
-      OEDBAMZNLINUX2: ami-0e0557452d6f7c817
+      OEDBAMZNLINUX2: ami-0510224fa0bd7f852
     eu-north-1:
-      OEDBAMZNLINUX2: ami-0a0effabf842924a6
+      OEDBAMZNLINUX2: ami-010d5ff68555cc924
     eu-south-1:
-      OEDBAMZNLINUX2: ami-009709cf4ee02ed7f
+      OEDBAMZNLINUX2: ami-0272c02912c3794e9
     eu-west-1:
-      OEDBAMZNLINUX2: ami-077487597a558f6d0
+      OEDBAMZNLINUX2: ami-00dff8f67a82da0bc
     eu-west-2:
-      OEDBAMZNLINUX2: ami-0958781f4ae54d3e1
+      OEDBAMZNLINUX2: ami-04f9e8d1fbdceedc8
     eu-west-3:
-      OEDBAMZNLINUX2: ami-0025571b9b574c1ea
+      OEDBAMZNLINUX2: ami-0b0f19f1eccff5be0
     sa-east-1:
-      OEDBAMZNLINUX2: ami-00c9ae0981d113b2d
+      OEDBAMZNLINUX2: ami-0f72a338c9ea66831
     us-east-1:
-      OEDBAMZNLINUX2: ami-097e80371535eae7f
+      OEDBAMZNLINUX2: ami-09d96a6bdd81cc2c1
     us-east-2:
-      OEDBAMZNLINUX2: ami-078ff0726bdd8da26
+      OEDBAMZNLINUX2: ami-08c4c8dbda953a8d0
     us-west-1:
-      OEDBAMZNLINUX2: ami-01b9af9852541ab1e
+      OEDBAMZNLINUX2: ami-0b0b7d2bbfa4b3e4a
     us-west-2:
-      OEDBAMZNLINUX2: ami-07c8f563726d2796e
+      OEDBAMZNLINUX2: ami-05e06a07fd711ebb6
 Resources:
   NotificationTopic:
     Type: "AWS::SNS::Topic"
